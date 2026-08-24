@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio personal - Elian Bargaz - Desarrollador Full Stack y DevOps" />
+  <title>Elian Bargaz | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Pixelify+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Capa decorativa de scanlines en el fondo -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Cabecera fija y navegación a las secciones -->
+  <header class="site-header" id="inicio">
+    <div class="header-inner">
+      <a class="logo" href="#inicio">EB://</a>
+      <nav class="main-nav" aria-label="Nav principal">
+        <ul>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Skills</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero (primera seccion grande o principal), nombre como marca principal, tagline y cuentas de contacto/proyectos -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-boot">boot complete_</p>
+      <h1 id="hero-title" class="hero-brand">Elian Bargaz</h1>
+      <div class="hero-intro">
+        <p class="hero-tagline">
+          Full Stack &amp; DevOps · Argentina · 2 años construyendo sistemas que no se (casi nunca) caen a las 3 AM
+        </p>
+        <img
+          class="hero-deco"
+          src="img/crt-terminal.svg"
+          alt="imagen de un monitor con terminal con datos personales de nombre y apellido: Elian Bargaz"
+          width="320"
+          height="240"
+        />
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contacto">Iniciar contacto</a>
+        <a class="btn btn-ghost" href="#proyectos">Ver proyectos</a>
+      </div>
+      <ul class="social-links" aria-label="Redes sociales">
+        <li>
+          <a href="https://github.com/Elibar19" target="_blank" rel="noopener noreferrer">
+            <img src="img/icon-github.svg" alt="icono de github" width="20" height="20" />
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/elianbargaz/" target="_blank" rel="noopener noreferrer">
+            <img src="img/icon-linkedin.svg" alt="icono de linkedin" width="20" height="20" />
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Presentación personal, perfil, formación y rol actual -->
+    <section class="section" id="sobre-mi" aria-labelledby="sobre-mi-title">
+      <div class="section-head">
+        <span class="section-code">&gt; cat about.txt</span>
+        <h2 id="sobre-mi-title">Sobre mí</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Soy desarrollador <strong>full stack</strong> y <strong>DevOps</strong> desde Argentina.
+            Trabajo hace dos años en una empresa de mail marketing: aplicaciones, reportes,
+            automatizaciones, soporte de servidores y configuración de dominios.
+          </p>
+          <p>
+            Cursé diversos cursos de programación y redes. Actualmente estudio la
+            <strong>Tecnicatura Superior en Desarrollo de Software</strong> y también soy
+            <strong>Licenciado en Nutrición</strong>.
+          </p>
+          <ul class="status-list">
+            <li><span class="dot"></span> Ubicación: Argentina</li>
+            <li><span class="dot"></span> Rol: Full Stack + DevOps</li>
+            <li><span class="dot"></span> Modo: aprendiendo siempre</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img
+            src="img/pixel-avatar.svg"
+            alt="avatar de Elian Bargaz"
+            width="200"
+            height="200"
+          />
+          <figcaption>player_01.elian</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Habilidades técnicas -->
+    <section class="section" id="habilidades" aria-labelledby="habilidades-title">
+      <div class="section-head">
+        <span class="section-code">&gt; ls ./skills/</span>
+        <h2 id="habilidades-title">Habilidades</h2>
+      </div>
+      <p class="section-lead">Herramientas con las que trabajo día a día.</p>
+      <ul class="skills-grid">
+        <li class="skill-item">Linux</li>
+        <li class="skill-item">Bash</li>
+        <li class="skill-item">JavaScript</li>
+        <li class="skill-item">Node.js</li>
+        <li class="skill-item">Java</li>
+        <li class="skill-item">React</li>
+        <li class="skill-item">GitHub</li>
+        <li class="skill-item">Redis</li>
+        <li class="skill-item">SQL</li>
+        <li class="skill-item">DevOps</li>
+        <li class="skill-item">Redes</li>
+        <li class="skill-item">Dominios</li>
+      </ul>
+    </section>
+
+    <!-- Experiencia laboral, tareas del día a día -->
+    <section class="section" id="experiencia" aria-labelledby="experiencia-title">
+      <div class="section-head">
+        <span class="section-code">&gt; history --xp</span>
+        <h2 id="experiencia-title">Experiencia</h2>
+      </div>
+      <p class="section-lead">Lo que hago en el día a día laboral.</p>
+      <div class="xp-list">
+        <article class="xp-item">
+          <h3>Aplicaciones web</h3>
+          <p>Desarrollo full stack de herramientas internas y productos orientados a mail marketing.</p>
+        </article>
+        <article class="xp-item">
+          <h3>Reportes y datos</h3>
+          <p>Construcción de reportes y consultas sobre bases SQL para operar campañas y métricas.</p>
+        </article>
+        <article class="xp-item">
+          <h3>Automatizaciones</h3>
+          <p>Scripts y flujos que reducen trabajo manual: Bash, Node.js y servicios auxiliares como Redis.</p>
+        </article>
+        <article class="xp-item">
+          <h3>Infra y dominios</h3>
+          <p>Soporte de servidores Linux, monitoreo, configuración de dominios y DNS.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Proyecto destacado Nutrily (unión de desarrollo y nutrición) -->
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="section-head">
+        <span class="section-code">&gt; open ./projects/</span>
+        <h2 id="proyectos-title">Proyectos</h2>
+      </div>
+      <p class="section-lead">Trabajos propios donde uní desarrollo y nutrición.</p>
+
+      <article class="project">
+        <div class="project-visual">
+          <img
+            src="img/nutrily.png"
+            alt="Captura de pantalla del inicio de la plataforma Nutrily"
+            width="420"
+            height="260"
+          />
+        </div>
+        <div class="project-body">
+          <p class="project-label">Proyecto destacado</p>
+          <h3>Nutrily</h3>
+          <p>
+            Plataforma para nutricionistas orientada a la gestión de pacientes,
+            seguimiento de progreso, cálculos nutricionales y creación de planes alimenticios.
+            Un consultorio nutricional digital, simple y profesional.
+          </p>
+          <ul class="project-tags">
+            <li>Gestión de pacientes</li>
+            <li>Seguimiento</li>
+            <li>Cálculos nutricionales</li>
+            <li>Planes alimenticios</li>
+          </ul>
+          <a
+            class="btn btn-primary"
+            href="https://nutrily-nu.vercel.app/login?callbackUrl=/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver Nutrily
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Contacto: redes visibles + formulario con labels -->
+    <section class="section" id="contacto" aria-labelledby="contacto-title">
+      <div class="section-head">
+        <span class="section-code">&gt; mail --compose</span>
+        <h2 id="contacto-title">Contacto</h2>
+      </div>
+      <p class="section-lead">Querés escribirme? Dejá un mensaje o encontrame en redes.</p>
+
+      <ul class="social-links social-links-contact" aria-label="Enlaces de contacto">
+        <li>
+          <a href="https://github.com/Elibar19" target="_blank" rel="noopener noreferrer">
+            <img src="img/icon-github.svg" alt="icono de github" width="20" height="20" />
+            github.com/Elibar19
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/elianbargaz/" target="_blank" rel="noopener noreferrer">
+            <img src="img/icon-linkedin.svg" alt="icono de linkedin" width="20" height="20" />
+            linkedin.com/in/elianbargaz
+          </a>
+        </li>
+      </ul>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" />
+        </div>
+        <div class="field field-full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar señal</button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer con enlaces a GitHub / LinkedIn -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Elian Bargaz · PFO Frontend · Hecho con HTML &amp; CSS</p>
+    <p class="footer-socials">
+      <a href="https://github.com/Elibar19" target="_blank" rel="noopener noreferrer">GitHub</a>
+      ·
+      <a href="https://www.linkedin.com/in/elianbargaz/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+    <p class="footer-blink">connection stable_</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
